@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #b2fefa, #0ed2f7);
+  color: #004d40;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  background-color: #ffffffdd;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #00695c;
+  margin-bottom: 20px;
+}
+
+.top-image {
+  width: 100%;
+  max-height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.message {
+  font-size: 1.2em;
+  margin: 20px 0;
+  color: #00695c;
+}
+
+#startButton {
+  padding: 12px 30px;
+  background-color: #00796b;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+#startButton:hover {
+  background-color: #004d40;
+}
+
+.timer-container {
+  margin: 30px auto 10px;
+  font-size: 2em;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+.glass-container {
+  position: relative;
+  width: 150px;
+  height: 300px;
+  margin: 20px auto;
+  border: 6px solid #00796b;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.water {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 0%;
+  background: linear-gradient(to top, #4dd0e1, #81ecec);
+  transition: height 1s linear;
+}
+
+.bottle-image {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  opacity: 0.3;
+}
+
+h3 {
+  font-size: 1.5em;
+  margin-top: 30px;
+  color: #00796b;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1em;
+  margin: 20px auto;
+  max-width: 500px;
+  color: #004d40;
+}
+
+ul li {
+  margin: 10px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+ul li::before {
+  content: "💧";
+  position: absolute;
+  left: 0;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #004d40;
+}
